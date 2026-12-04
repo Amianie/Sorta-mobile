@@ -1,0 +1,15 @@
+name: sorta_mobile
+description: A community platform for sorting and collecting plastic waste.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+
+flutter:
+  uses-material-design: true
